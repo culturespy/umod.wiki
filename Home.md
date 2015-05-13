@@ -1,4 +1,4 @@
-I rescued this project from Google Code. I am unable to contact the developer, or I would have asked them to import it themselves. I have no interest in maintaining it, but I didn't want something this useful to be lost. If someone wants this project, let me know. Thanks.
+I rescued this project from Google Code. I am trying to contact the original developer, and if they are interested I will be turning it over to them. I have no interest in maintaining this, but I didn't want something this useful to be lost.
 
 .....
 

@@ -6,14 +6,12 @@ From the original page:
 
 TexMod
 
-TexMod was originally created by RS as a modding utility for “Tomb Raider 7: Legend” back in 2006. It allows to extract textures from DirectX 9 applications, and to pack eventually changed textures into TPF files (TexMod Package File) to load those back to the application replacing the original textures. This allowed players to change the appearance of Lara Croft and other characters of the game. TexMod and a lot customizations are still available at Tomb Raider HUB.
+TexMod was originally created by RS as a modding utility for “Tomb Raider 7: Legend” back in 2006. It allows to extract textures from DirectX 9 applications, and to pack eventually changed textures into TPF files (TexMod Package File) to load those back to the application replacing the original textures. This allowed players to change the appearance of Lara Croft and other characters of the game. TexMod and a lot customizations are still available at [Tomb Raider HUB](http://tombraiderhub.com/tr7/modding/).
 
-Years later, players of Guild Wars discovered TexMod and its great functionality, and so they started to make their own customizations for Guild Wars. Being to only real way to change a player's interface, plus the fact that it was being allowed by the developer ArenaNet, it got very popular. Now when searching for TexMod on google, the first result is linking to an article about it on the official Guild Wars Wiki.
+Years later, players of Guild Wars discovered TexMod and its great functionality, and so they started to make their own customizations for Guild Wars. Being to only real way to change a player's interface, plus the fact that it was being allowed by the developer ArenaNet, it got very popular. Now when searching for TexMod on google, the first result is linking to an article about it on [the official Guild Wars Wiki](http://wiki.guildwars.com/wiki/Guide_to_modifying_in-game_graphics).
 
 However as great as the original TexMod is, its development stopped with the actual release of it, so this project is an approach to create an open source port of TexMod while integrating new features and hopefully a great future compilance (regarding DirectX 10 and 11).
 Universal Modding Engine (uMod)
-
-Wiki in Englisch ; Wiki in Deutsch
 
 We decided to rename the project (earlier OpenTexMod).
 

@@ -1,10 +1,10 @@
 The original author of the project left behind several zip files. I am copying the original file descriptions in quotes. I have not personally checked any of these files, I am just rehosting them to preserve the original project:
 
-[texmod.zip](https://dl.dropboxusercontent.com/u/54407628/umod/texmod.zip) - "Original Texmod v0.9 beta"
+[texmod.zip](https://www.dropbox.com/s/1tjqz351hvczyh6/texmod.zip?dl=0) - "Original Texmod v0.9 beta"
 
 ***
 
-[uMod_v1_r44.zip](https://dl.dropboxusercontent.com/u/54407628/umod/uMod_v1_r44.zip) - "uMod V 1.0 (r44)   Featured" (Note: If you're modding Guild Wars, I believe this is what you want.)
+[uMod_v1_r44.zip](https://www.dropbox.com/s/akuynwgakfwk9z2/uMod_v1_r44.zip?dl=0) - "uMod V 1.0 (r44)   Featured" (Note: If you're modding Guild Wars, I believe this is what you want.)
 > uMod V1.0 (r44)
 
 > Difference to Version (r40):
@@ -13,11 +13,11 @@ The original author of the project left behind several zip files. I am copying t
 
 ***
 
-[uMod_source_r44.zip](https://dl.dropboxusercontent.com/u/54407628/umod/uMod_Source_r44.zip) - "uMod V 1.0 (r44) Source"
+[uMod_source_r44.zip](https://www.dropbox.com/s/hzyjld9y0m341ul/uMod_Source_r44.zip?dl=0) - "uMod V 1.0 (r44) Source"
 
 ***
 
-[uMod_alpha_v2_r49.zip](https://dl.dropboxusercontent.com/u/54407628/umod/uMod_alpha_v2_r49.zip) - "uMod V2.0 Alpha (r49)   Featured"
+[uMod_alpha_v2_r49.zip](https://www.dropbox.com/s/gxjva9l2jf8d4jk/uMod_alpha_v2_r49.zip?dl=0) - "uMod V2.0 Alpha (r49)   Featured"
 > Here comes uMod V2.0 Alpha
 
 > Two minor bug fixes, but there are many new lines of code -> again Alpha status ;)
@@ -34,7 +34,7 @@ The original author of the project left behind several zip files. I am copying t
 
 ***
 
-[uMod_alpha_v2_r53.zip](https://dl.dropboxusercontent.com/u/54407628/umod/uMod_alpha_v2_r53.zip) - "uMod V2.0 Alpha (r53)"
+[uMod_alpha_v2_r53.zip](https://www.dropbox.com/s/6tdedg0dpucxa5p/uMod_alpha_v2_r53.zip?dl=0) - "uMod V2.0 Alpha (r53)"
 > This Version has performance issues.
 
 > compared to (r52)
@@ -53,9 +53,9 @@ The original author of the project left behind several zip files. I am copying t
 
 ***
 
-[uMod_alpha_v2_r53_with_log.zip](https://dl.dropboxusercontent.com/u/54407628/umod/uMod_alpha_v2_r53_with_log.zip) - "uMod V2.0 Alpha (r53)"
+[uMod_alpha_v2_r53_with_log.zip](https://www.dropbox.com/s/t0d9r8h37crkls6/uMod_alpha_v2_r53_with_log.zip?dl=0) - "uMod V2.0 Alpha (r53)"
 > In this version the logging mode is enabled.
 
 ***
 
-[uMod_Source_r53.zip](https://dl.dropboxusercontent.com/u/54407628/umod/uMod_Source_r53.zip) - "uMod V2.0 Alpha (r53) Source"
+[uMod_Source_r53.zip](https://www.dropbox.com/s/7e6d9i9zlnflvm2/uMod_Source_r53.zip?dl=0) - "uMod V2.0 Alpha (r53) Source"
